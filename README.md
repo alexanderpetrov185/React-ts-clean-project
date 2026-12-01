@@ -1,3 +1,18 @@
-﻿# React-ts-clean-project
+# React-ts-clean-project
 
-Заготовка проекта на React + TypeScript с Webpack. Один коммит, без активной разработки. Может использоваться как стартовый шаблон.
+Заготовка приложения на React и TypeScript с Webpack.
+
+## О проекте
+
+Стартовый шаблон для разработки веб-интерфейсов на React с типизацией через TypeScript.
+
+## Технологии
+
+- React, TypeScript, Webpack
+
+## Запуск
+
+```bash
+npm install
+npm run dev
+```
